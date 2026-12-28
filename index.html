@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111418">
+  <title>יומן אימונים</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>יומן אימונים</h1>
+    <p id="queue"></p>
+    <nav id="tabs" aria-label="בחירת אימון"></nav>
+    <p class="hint">משקל באפור יירשם אוטומטית. כתוב חזרות כדי לשמור סט.</p>
+    <div id="list"></div>
+    <button id="finish" class="primary">סיימתי את האימון</button>
+    <p id="msg" role="status"></p>
+    <footer>
+      <button id="export">גיבוי לקובץ</button>
+      <label class="button">שחזור מקובץ<input id="import" type="file" accept=".json,application/json" hidden></label>
+    </footer>
+  </main>
+  <script src="logic.js"></script>
+  <script src="program.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

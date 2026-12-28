@@ -1,0 +1,11 @@
+{
+  "name": "יומן אימונים",
+  "short_name": "אימונים",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111418",
+  "theme_color": "#111418",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
